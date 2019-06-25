@@ -5,3 +5,6 @@
 
 ### Node-RED で変更されたファイルを読み込む
 [Node-RED で変更されたファイルを読み込む](https://qiita.com/diskn/items/8b703c5a0c46541a1f2c)
+
+### Node-Red でデータをCSVに保存する
+[Node-REDで温度などの時系列データをCSVファイルに保存する](https://tibbo-pi.co-works.co.jp/blog/node-red%E3%81%A7%E6%B8%A9%E5%BA%A6%E3%81%AA%E3%81%A9%E3%81%AE%E6%99%82%E7%B3%BB%E5%88%97%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92csv%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E4%BF%9D%E5%AD%98%E3%81%99/)
