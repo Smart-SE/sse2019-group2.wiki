@@ -14,3 +14,18 @@
 
 ### Node-REDでWebページを作ろう
 https://tibbo-pi.co-works.co.jp/blog/node-red%E3%81%A7web%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86/
+
+### 19行のコードで簡単に作成できるJavaScriptカウントダウンタイマー
+[19行のコードで簡単に作成できるJavaScriptカウントダウンタイマー](https://iwb.jp/easy-javascript-countdown-timer/)
+
+
+### 【JavaScript】ライブラリを使わずにプログレスバーを実装する
+[【JavaScript】ライブラリを使わずにプログレスバーを実装する](https://kuroeveryday.blogspot.com/2016/03/progressbar.html)
+
+### プログレスバーを簡単に実装できるprogressbar.js
+[プログレスバーを簡単に実装できるprogressbar.js](https://bagelee.com/design/javascript/create_progress_bars_with_progressbarjs/)
+- ⇒UIはこちらのほうが美しいが、期待の動作ができなかったので、参考で記載。
+
+### Node.jsからシェルコマンドを実行する
+[Node.jsからシェルコマンドを実行する](http://tkybpp.hatenablog.com/entry/2016/04/25/163246)
+
